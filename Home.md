@@ -1,5 +1,7 @@
 Build a custom model and help Watson Assistant to identify correct Source and Destination in user queries.
 
+Blog- https://dzone.com/articles/identify-location-entities-accurately-in-chatbot
+
 **Problem Statement:** I need to book a flight to Bangalore from Chennai.
 
 When a user is interacting with chatbot for booking his journey(maybe flight/train/bus), the chatbot can identify source and destination correctly if user query mentions source location as first and destination location as second. For e.g.
